@@ -89,6 +89,14 @@ Po korekcie listy w aplikacji kliknij „Przygotuj zapis do ewaluacji”, przy k
 
 Listę sprawdzaj przy otwartej lodówce, a ilości przepisuj z opakowań. Lista powstaje z poprawiania odpowiedzi modelu, więc łatwo przepuścić jego błędy (reguły w D-003). Ten sam skan można potem przeliczyć innym modelem: `uv run scan data/scans/scan_NNN --model ...`.
 
+Wyniki wszystkich skanów w jednym miejscu:
+
+```
+uv run eval-scans --out docs/wyniki-zbiorcze.md
+```
+
+Przelicza metryki na aktualnych ręcznych listach i zapisanych odpowiedziach modeli (bez wywołań modelu) i zapisuje [docs/wyniki-zbiorcze.md](docs/wyniki-zbiorcze.md): opis zbioru, podsumowanie według modelu (recall osobno dla produktów widocznych, częściowo zasłoniętych i schowanych), tabelę wszystkich przebiegów i najczęstsze błędy. Po każdym nowym skanie albo poprawce w `ground_truth.json` generujemy ten plik od nowa.
+
 ## Baza przepisów (Food.com)
 
 Danych nie ma w repo (licencja, D-010). Potrzebne są dwa pliki w `data/raw/`:

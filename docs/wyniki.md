@@ -2,6 +2,8 @@
 
 Dziennik pomiarów do raportu końcowego. Każdy wpis to jeden przebieg: który model, na jakich zdjęciach, jakie liczby i co z nich wynika. Metryki są zdefiniowane w D-003 w [specyfikacji](specyfikacja.md). Wpisów nie nadpisujemy. Jeśli coś przeliczamy, dopisujemy nowy wpis.
 
+**Zbiorcze liczby ze wszystkich skanów są w [wyniki-zbiorcze.md](wyniki-zbiorcze.md)** (`uv run eval-scans --out docs/wyniki-zbiorcze.md`). Tutaj zostaje dziennik: co mierzyliśmy i co z tego wynika.
+
 ## 12.11.2026: scan_001, `gemini-3.1-flash-lite`, pierwszy przebieg
 
 **Status: policzone ręcznie i potwierdzone przez `evaluation.evaluate` (te same liczby).**

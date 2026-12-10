@@ -37,6 +37,8 @@ class ScanMetrics(BaseModel):
     recall: float | None
     recall_seen: float | None
     recall_by_visibility: dict[Visibility, float | None]
+    expected_by_visibility: dict[Visibility, int] = {}
+    found_by_visibility: dict[Visibility, int] = {}
     precision: float | None
     f1: float | None
     missed: list[str]
@@ -117,11 +119,14 @@ def evaluate(truth: GroundTruth, prediction: ScanResult) -> ScanMetrics:
 
     seen = [item for item in expected if item.visibility != "hidden"]
     matched_seen = [item for item in matched if item.visibility != "hidden"]
+    expected_by_visibility = {
+        visibility: sum(item.visibility == visibility for item in expected) for visibility in VISIBILITY_ORDER
+    }
+    found_by_visibility = {
+        visibility: sum(item.visibility == visibility for item in matched) for visibility in VISIBILITY_ORDER
+    }
     recall_by_visibility = {
-        visibility: ratio(
-            sum(item.visibility == visibility for item in matched),
-            sum(item.visibility == visibility for item in expected),
-        )
+        visibility: ratio(found_by_visibility[visibility], expected_by_visibility[visibility])
         for visibility in VISIBILITY_ORDER
     }
 
@@ -137,6 +142,8 @@ def evaluate(truth: GroundTruth, prediction: ScanResult) -> ScanMetrics:
         recall=recall,
         recall_seen=ratio(len(matched_seen), len(seen)),
         recall_by_visibility=recall_by_visibility,
+        expected_by_visibility=expected_by_visibility,
+        found_by_visibility=found_by_visibility,
         precision=precision,
         f1=f1_score(precision, recall),
         missed=sorted(item.ingredient_id for item in missed),
