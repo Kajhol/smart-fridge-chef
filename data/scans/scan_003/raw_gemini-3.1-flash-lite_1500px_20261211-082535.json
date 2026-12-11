@@ -1,0 +1,116 @@
+{
+  "items": [
+    {
+      "ingredient_id": "milk",
+      "label": "mleko UHT Stąd Takie Dobre! 1 l",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "syrop bez cukru 500 ml",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos meksykański",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda sarepska Kamis",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "sos hot sauce",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "red_wine",
+      "label": "wino czerwone Primitivo",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "egg",
+      "label": "jajka",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ham",
+      "label": "frankfurterki z szynki Pikok",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "kapusta młoda z koperkiem Provitus",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "black_olives",
+      "label": "oliwki",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z ogórkami",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z warzywami",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "label": "jogurt naturalny Stąd Takie Dobre! 400 g",
+      "quantity": 1.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "Skyr jogurt",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "label": "mozzarella w kulkach",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "mix serów startych",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    }
+  ]
+}

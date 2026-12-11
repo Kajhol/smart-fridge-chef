@@ -1,0 +1,102 @@
+{
+  "items": [
+    {
+      "ingredient_id": "milk",
+      "label": "mleko UHT 0,5% Stąd takie Dobre! 1 l",
+      "quantity": 2000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "red_wine",
+      "label": "wino czerwone Primitivo 750 ml",
+      "quantity": 750.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda Sarepska Kamis 180 g",
+      "quantity": 180.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "sos ostry Roleski Jalapeno",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "syrop klonowy zero Allnutrition",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "egg",
+      "label": "jajka kurze",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "frankfurterki z szynki Pikok 105 g",
+      "quantity": 105.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cabbage",
+      "label": "kapusta młoda z koperkiem Provitus 480 g",
+      "quantity": 480.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "coconut_milk",
+      "label": "mleko kokosowe w puszce 400 ml",
+      "quantity": 400.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "oliwki zielone drylowane w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "krem owocowo-czekoladowy Allnutrition Frulove 500 g",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "label": "jogurt naturalny 3% Stąd takie Dobre! 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "label": "ser mozzarella Kaufland Classic 125 g",
+      "quantity": 125.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "label": "ser tarty mozzarella do pizzy",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    }
+  ]
+}

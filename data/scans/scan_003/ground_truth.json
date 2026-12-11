@@ -1,0 +1,43 @@
+{
+  "scan_id": "scan_003",
+  "date": "2026-12-11",
+  "photos": {
+    "drzwi.png": "door",
+    "polki_gorne.png": "shelves_upper",
+    "polki_dolne.png": "shelves_lower"
+  },
+  "notes": "Lodówka koleżanki. Listę spisała właścicielka przy lodówce (ilości z jej opisu, część szacowana: „końcówka”, „pół”), widoczność oznaczyliśmy my na podstawie zdjęć. Zdjęcia przesłane komunikatorem, zmniejszone do 1152×2048. Niepewne: puszka „Bio light … kokos 400 ml” na górnej półce (na liście jako woda kokosowa, etykieta sugeruje mleczko kokosowe) i torebka w szufladzie na dole zdjęcia półek dolnych (nie wiemy, co w niej jest).",
+  "ignored_ids": {"coconut_milk": "puszka „Bio light … kokos 400 ml”: według właścicielki woda kokosowa, według etykiety (i modelu) mleczko kokosowe; nie rozstrzygnęliśmy, więc nie liczymy"},
+  "items": [
+    {"ingredient_id": "egg", "label": "jajka", "quantity": 4, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": "dill", "label": "koperek, kiść", "quantity": 50, "unit": "g", "visibility": "hidden"},
+    {"ingredient_id": "plain_yogurt", "label": "jogurty greckie / skyr, 2 opakowania", "quantity": 900, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "plain_yogurt", "label": "jogurt naturalny 3% Stąd takie Dobre, 1 cały i 1 napoczęty", "quantity": 600, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": "mozzarella", "label": "mozzarella light, 4 opakowania", "quantity": 500, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": "mozzarella", "label": "mozzarella tarta", "quantity": 300, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "cottage_cheese", "label": "twarożek", "quantity": 200, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "milk", "label": "mleko UHT 0,5% Stąd takie Dobre, 3 × 1 l", "quantity": 3000, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": "maple_syrup", "label": "syrop do pancake'ów nr 1 (napoczęty)", "quantity": 300, "unit": "ml", "visibility": "partial"},
+    {"ingredient_id": "maple_syrup", "label": "syrop do pancake'ów nr 2 (napoczęty)", "quantity": 300, "unit": "ml", "visibility": "partial"},
+    {"ingredient_id": "maple_syrup", "label": "syrop do pancake'ów nr 3 (napoczęty)", "quantity": 300, "unit": "ml", "visibility": "partial"},
+    {"ingredient_id": "ketchup", "label": "ketchup duży, 2 sztuki", "quantity": 900, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "ketchup", "label": "ketchup ostry mały, końcówka", "quantity": 50, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "mustard", "label": "musztarda sarepska Kamis", "quantity": 185, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": "mustard", "label": "musztarda nr 2 (napoczęta)", "quantity": 180, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "mustard", "label": "musztarda nr 3 (napoczęta)", "quantity": 180, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "red_wine", "label": "czerwone wino Primitivo, prawie całe", "quantity": 700, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": "hot_sauce", "label": "ostry sos, cała butelka", "quantity": 150, "unit": "ml", "visibility": "partial"},
+    {"ingredient_id": "hot_sauce", "label": "ostry sos, końcówka", "quantity": 20, "unit": "ml", "visibility": "partial"},
+    {"ingredient_id": "olive_oil", "label": "oliwa, 2 butelki", "quantity": 1000, "unit": "ml", "visibility": "hidden"},
+    {"ingredient_id": null, "label": "frankfurterki z szynką Pikok, pół paczki", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "korniszony, kilka napoczętych słoików", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "ogórki w słoiku, cały", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "kapusta w słoiku, prawie cały", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "kapusta młoda z koperkiem Provitus, końcówka", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "oliwki zielone, trochę", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "woda kokosowa, pół puszki (według właścicielki)", "quantity": 200, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": null, "label": "krem czekoladowy Allnutrition Frulove", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "sos salsa", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "syrop Pepsi do saturatora, pół butelki", "quantity": 1, "unit": "pcs", "visibility": "partial"}
+  ]
+}
