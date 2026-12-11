@@ -102,3 +102,18 @@ def test_ratio_and_f1_edge_cases():
 def test_ground_truth_rejects_typo_in_visibility():
     with pytest.raises(ValidationError):
         truth_item("egg", visibility="visable")
+
+
+def test_ignored_ids_count_on_neither_side():
+    truth = GroundTruth(
+        scan_id="test",
+        date="2026-12-10",
+        photos={"a.jpg": "door"},
+        items=[truth_item("egg"), truth_item("white_wine")],
+        ignored_ids={"honey": "nie wiemy, co jest w słoiku", "white_wine": "nie wiemy, co jest w butelce"},
+    )
+    metrics = evaluate(truth, ScanResult(items=[predicted_item("egg"), predicted_item("honey")]))
+    assert metrics.expected == 1
+    assert metrics.predicted == 1
+    assert metrics.precision == 1
+    assert metrics.hallucinations == []

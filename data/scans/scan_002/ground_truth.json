@@ -1,0 +1,38 @@
+{
+  "scan_id": "scan_002",
+  "date": "2026-12-10",
+  "photos": {
+    "drzwi.png": "door",
+    "polki_gorne.png": "shelves_upper",
+    "cala_lodowka.png": "shelves_lower",
+    "szuflada.png": "extra"
+  },
+  "notes": "Lodówka znajomej osoby. Lista spisana ze zdjęć, a nie przy otwartej lodówce: brak produktów schowanych, ilości szacunkowe (błędu ilości nie interpretujemy). Zdjęcie całej lodówki (shelves_lower) pokazuje też górne półki i szufladę, więc te produkty są na dwóch zdjęciach (test duplikatów). Nie zidentyfikowaliśmy: słoika z wodą na drzwiach, białej butelki na trzeciej półce, pojemników na górnej półce i zielonej torebki na dolnej półce.",
+  "ignored_ids": {"honey": "słoik na dole drzwi: model widzi miód, my nie umiemy rozstrzygnąć (prawdopodobnie woda), więc nie liczymy"},
+  "items": [
+    {"ingredient_id": "vanilla_extract", "label": "aromat waniliowy (mała buteleczka)", "quantity": 9, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": null, "label": "aromat migdałowy Delecta", "quantity": 9, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": "chocolate_chips", "label": "czekolada gorzka z całymi orzechami Fin Carré", "quantity": 100, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": "mayonnaise", "label": "majonez Winiary (drzwi, ok. połowa)", "quantity": 200, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": "mayonnaise", "label": "majonez Winiary Dekoracyjny (półka, ok. połowa)", "quantity": 200, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": "milk", "label": "mleko Łaciate 3,2%", "quantity": 1000, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": "milk", "label": "napój owsiany Alpro Barista", "quantity": 1000, "unit": "ml", "visibility": "partial"},
+    {"ingredient_id": "milk", "label": "napój Alpro waniliowy", "quantity": 1000, "unit": "ml", "visibility": "partial"},
+    {"ingredient_id": "cream_cheese", "label": "serek Łaciaty lekki na kanapki", "quantity": 300, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "hard_cheese", "label": "ser żółty w plastrach (m.in. gouda wędzona), 2 paczki", "quantity": 300, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "ham", "label": "szynka w plastrach, 2 paczki", "quantity": 200, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "parmesan", "label": "Grana Padano wiórki, 2 paczki", "quantity": 160, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": "tomato", "label": "pomidory", "quantity": 4, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": "cucumber", "label": "ogórki", "quantity": 2, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": "garlic", "label": "czosnek w siatce, 2 główki", "quantity": 100, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": "lemon", "label": "cytryna", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": "sweet_potato", "label": "batat", "quantity": 400, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": null, "label": "powidła śliwkowe Łowicz", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "dżem agrest z kiwi Herbapol", "quantity": 280, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": null, "label": "dżem z borówki brusznicy IKEA Sylt Lingon", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "korniszony All Seasons", "quantity": 670, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": null, "label": "tuńczykowy twist King Oscar", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "karma dla kota Feringa", "quantity": 400, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": null, "label": "Schweppes", "quantity": 1, "unit": "pcs", "visibility": "visible"}
+  ]
+}

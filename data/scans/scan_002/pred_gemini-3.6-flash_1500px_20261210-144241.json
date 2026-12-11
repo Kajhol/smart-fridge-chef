@@ -1,0 +1,137 @@
+{
+  "items": [
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Łaciate 3,2% 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek śmietankowy Łaciate",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez Dekoracyjny Winiary",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "hard_cheese",
+      "label": "ser żółty w plastrach Gouda",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "parmesan",
+      "label": "ser Grana Padano tarty",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "tomato",
+      "label": "pomidor",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cucumber",
+      "label": "ogórek",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "sweet_potato",
+      "label": "batat",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "garlic",
+      "label": "czosnek",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "chocolate_chips",
+      "label": "czekolada gorzka z całymi orzechami Fin Carré 100 g",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "honey",
+      "label": "miód w słoiku",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój owsiany Alpro Barista 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój waniliowy Alpro 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "powidła śliwkowe z nutą piernika Łowicz 280 g",
+      "quantity": 280.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem z borówki brusznicy IKEA Sylt Lingon 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki konserwowe Alle Seasons 670 g",
+      "quantity": 670.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "tuńczykowy twist King Oscar 160 g",
+      "quantity": 160.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem agrestowy Herbapol 280 g",
+      "quantity": 280.0,
+      "unit": "g",
+      "confidence": "medium"
+    }
+  ]
+}

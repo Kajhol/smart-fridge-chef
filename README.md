@@ -2,7 +2,7 @@
 
 Robisz telefonem kilka zdjęć lodówki, a aplikacja rozpoznaje produkty (Vision LLM, domyślnie Gemini), daje poprawić listę i proponuje do 3 przepisów z bazy Food.com, dopasowanych do tego, co masz, oraz do Twoich alergii i preferencji. Przepisy wybiera i tłumaczy na polski drugi LLM. Klucze API są tylko w backendzie (FastAPI), aplikacja (Expo) zna jedynie jego adres.
 
-Dokumentacja: [docs/specyfikacja.md](docs/specyfikacja.md) (decyzje i otwarte pytania), [docs/Smart-Fridge-Chef-PoC.pdf](docs/Smart-Fridge-Chef-PoC.pdf) (założenia PoC).
+Dokumentacja: [docs/architektura.md](docs/architektura.md) (jak to działa, krok po kroku), [docs/wyniki-zbiorcze.md](docs/wyniki-zbiorcze.md) (wyniki rozpoznawania), [docs/specyfikacja.md](docs/specyfikacja.md) (decyzje i otwarte pytania), [docs/Smart-Fridge-Chef-PoC.pdf](docs/Smart-Fridge-Chef-PoC.pdf) (założenia PoC).
 
 ## Uruchomienie
 

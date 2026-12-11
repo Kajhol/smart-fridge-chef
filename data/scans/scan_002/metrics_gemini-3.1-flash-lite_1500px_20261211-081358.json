@@ -1,0 +1,47 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "max_side": 1500,
+  "seconds": 8.9,
+  "scan_id": "scan_002",
+  "expected": 16,
+  "predicted": 10,
+  "found": 9,
+  "recall": 0.5625,
+  "recall_seen": 0.5625,
+  "recall_by_visibility": {
+    "visible": 0.6,
+    "partial": 0.5,
+    "hidden": null
+  },
+  "expected_by_visibility": {
+    "visible": 10,
+    "partial": 6,
+    "hidden": 0
+  },
+  "found_by_visibility": {
+    "visible": 6,
+    "partial": 3,
+    "hidden": 0
+  },
+  "precision": 0.9,
+  "f1": 0.6923076923076923,
+  "missed": [
+    "chocolate_chips",
+    "garlic",
+    "ham",
+    "mayonnaise",
+    "milk",
+    "parmesan",
+    "vanilla_extract"
+  ],
+  "hallucinations": [
+    "onion"
+  ],
+  "duplicates": [],
+  "quantity_error": 0.2,
+  "unit_mismatches": [
+    "sweet_potato"
+  ],
+  "unknown_expected": 8,
+  "unknown_predicted": 6
+}

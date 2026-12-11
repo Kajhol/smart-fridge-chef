@@ -203,6 +203,19 @@ def dataset_section(scans: list[Scan]) -> list[str]:
     ]
 
 
+def notes_section(scans: list[Scan], ingredients: dict[str, Ingredient]) -> list[str]:
+    """Jak powstały ręczne listy i czego nie liczymy. Bez tego liczby z różnych skanów wyglądają na porównywalne."""
+    lines = ["## Uwagi do skanów", ""]
+    for scan in scans:
+        if not scan.truth.notes and not scan.truth.ignored_ids:
+            continue
+        lines.append(f"- **{scan.truth.scan_id}**: {scan.truth.notes}".rstrip())
+        for ingredient_id, reason in scan.truth.ignored_ids.items():
+            name = ingredients[ingredient_id].name_pl if ingredient_id in ingredients else ingredient_id
+            lines.append(f"  - Nie liczymy `{ingredient_id}` ({name}): {reason}")
+    return lines if len(lines) > 2 else []
+
+
 def summary_section(by_model: dict[str, Totals]) -> list[str]:
     rows = [
         [
@@ -288,6 +301,7 @@ def build_report(scans: list[Scan], ingredients: dict[str, Ingredient], today: d
         "",
         *dataset_section(scans),
         "",
+        *(notes + [""] if (notes := notes_section(scans, ingredients)) else []),
         *summary_section(by_model),
         "",
         *runs_section(scans),

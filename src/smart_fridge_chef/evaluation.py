@@ -27,6 +27,11 @@ class GroundTruth(BaseModel):
     date: date
     photos: dict[str, Zone]
     items: list[TruthItem]
+    # Jak powstała lista i czego nie obejmuje (np. "spisana ze zdjęć, bez produktów schowanych").
+    notes: str = ""
+    # ID, których w tym skanie nie liczymy po żadnej stronie, z powodem. Dla obiektów, których człowiek nie umiał
+    # zidentyfikować: jeśli model nazwał np. nieznaną butelkę winem, `white_wine` nie jest ani trafieniem, ani halucynacją.
+    ignored_ids: dict[str, str] = {}
 
 
 class ScanMetrics(BaseModel):
@@ -100,10 +105,9 @@ def quantity_errors(
 
 
 def evaluate(truth: GroundTruth, prediction: ScanResult) -> ScanMetrics:
-    expected = [item for item in truth.items if item.ingredient_id is not None and item.ingredient_id not in IGNORED_IDS]
-    predicted = [
-        item for item in prediction.items if item.ingredient_id is not None and item.ingredient_id not in IGNORED_IDS
-    ]
+    ignored = IGNORED_IDS | truth.ignored_ids.keys()
+    expected = [item for item in truth.items if item.ingredient_id is not None and item.ingredient_id not in ignored]
+    predicted = [item for item in prediction.items if item.ingredient_id is not None and item.ingredient_id not in ignored]
     expected_counts = Counter(item.ingredient_id for item in expected)
     predicted_counts = Counter(item.ingredient_id for item in predicted)
 

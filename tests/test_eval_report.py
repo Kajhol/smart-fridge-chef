@@ -99,3 +99,23 @@ def test_report_has_every_model_and_polish_names(tmp_path):
     assert "Pominięte: masło (2)" not in report  # każdy model ma swoją listę
     assert report.count("Pominięte: masło") == 2
     assert "Halucynacje: cebula" in report
+
+
+def test_report_lists_scan_notes_and_ignored_ids(tmp_path):
+    write_scan(tmp_path, "scan_001", [item("egg")], [("m", ["egg", "honey"], None)])
+    path = tmp_path / "scan_001" / "ground_truth.json"
+    truth = json.loads(path.read_text(encoding="utf-8"))
+    truth["notes"] = "Lista spisana ze zdjęć."
+    truth["ignored_ids"] = {"honey": "nie wiemy, co jest w słoiku"}
+    path.write_text(json.dumps(truth), encoding="utf-8")
+
+    report = build_report(collect_scans(tmp_path), load_ingredients(), date(2026, 12, 10))
+    assert "- **scan_001**: Lista spisana ze zdjęć." in report
+    assert "Nie liczymy `honey` (miód): nie wiemy, co jest w słoiku" in report
+    assert "| `m` | 1 | 1 | 100% (1/1) |" in report
+
+
+def test_report_has_no_notes_section_without_notes(tmp_path):
+    write_scan(tmp_path, "scan_001", [item("egg")], [("m", ["egg"], None)])
+    report = build_report(collect_scans(tmp_path), load_ingredients(), date(2026, 12, 10))
+    assert "Uwagi do skanów" not in report
