@@ -1,0 +1,56 @@
+{
+  "model": "gemini-3.6-flash",
+  "max_side": 1500,
+  "seconds": 27.0,
+  "scan_id": "scan_007",
+  "expected": 25,
+  "predicted": 14,
+  "found": 10,
+  "recall": 0.4,
+  "recall_seen": 0.47619047619047616,
+  "recall_by_visibility": {
+    "visible": 0.5,
+    "partial": 0.3333333333333333,
+    "hidden": 0.0
+  },
+  "expected_by_visibility": {
+    "visible": 18,
+    "partial": 3,
+    "hidden": 4
+  },
+  "found_by_visibility": {
+    "visible": 9,
+    "partial": 1,
+    "hidden": 0
+  },
+  "precision": 0.7142857142857143,
+  "f1": 0.5128205128205129,
+  "missed": [
+    "blue_cheese",
+    "blue_cheese",
+    "butter",
+    "butter",
+    "cottage_cheese",
+    "cucumber",
+    "hard_cheese",
+    "ketchup",
+    "ketchup",
+    "olive_oil",
+    "olive_oil",
+    "sour_cream",
+    "soy_sauce",
+    "soy_sauce",
+    "tomato_sauce"
+  ],
+  "hallucinations": [
+    "heavy_cream",
+    "orange_juice",
+    "plain_yogurt",
+    "yeast"
+  ],
+  "duplicates": [],
+  "quantity_error": 0.16666666666666669,
+  "unit_mismatches": [],
+  "unknown_expected": 32,
+  "unknown_predicted": 9
+}

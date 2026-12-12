@@ -1,0 +1,186 @@
+{
+  "items": [
+    {
+      "ingredient_id": "butter",
+      "label": "masło w kostce",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z przetworami",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "musztarda",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "sos Sriracha",
+      "quantity": 200.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z suszonymi pomidorami",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "label": "koncentrat pomidorowy",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "sour_cream",
+      "label": "śmietana 18%",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "chrzan tarty",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "majonez dekoracyjny",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos chilli słodki",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "przetwory w słoikach",
+      "quantity": 5.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło (3 kostki)",
+      "quantity": 600.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "bułki w torebce",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "sour_cream",
+      "label": "śmietana 18% 400g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski 200g",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski Delikate",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "label": "mozzarella w kulce",
+      "quantity": 125.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "label": "jogurt naturalny 400g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "bacon",
+      "label": "boczek wędzony",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "blue_cheese",
+      "label": "ser pleśniowy",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ham",
+      "label": "szynka wędzona",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "apple",
+      "label": "jabłko",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki kiszone",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "bell_pepper",
+      "label": "papryka czerwona",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "label": "sałata lodowa",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    }
+  ]
+}

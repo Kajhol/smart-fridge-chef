@@ -1,0 +1,144 @@
+{
+  "items": [
+    {
+      "ingredient_id": "butter",
+      "label": "masło w kostce",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos Sriracha",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "papryczki marynowane",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "label": "koncentrat pomidorowy",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos jogurtowy w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasta w słoiku",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos w butelce",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło 3x200g",
+      "quantity": 600.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "sour_cream",
+      "label": "śmietana 18% 400g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski 200g",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski 200g",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "label": "mozzarella",
+      "quantity": 125.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "label": "jogurt naturalny 400g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "bacon",
+      "label": "boczek wędzony",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "bell_pepper",
+      "label": "papryka czerwona",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki kiszone w woreczku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "label": "sałata lodowa",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "jabłko",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    }
+  ]
+}

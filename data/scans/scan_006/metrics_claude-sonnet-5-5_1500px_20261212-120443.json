@@ -1,0 +1,60 @@
+{
+  "model": "claude-sonnet-5-5",
+  "max_side": 1500,
+  "seconds": 8.6,
+  "scan_id": "scan_006",
+  "expected": 31,
+  "predicted": 14,
+  "found": 11,
+  "recall": 0.3548387096774194,
+  "recall_seen": 0.4074074074074074,
+  "recall_by_visibility": {
+    "visible": 0.47619047619047616,
+    "partial": 0.16666666666666666,
+    "hidden": 0.0
+  },
+  "expected_by_visibility": {
+    "visible": 21,
+    "partial": 6,
+    "hidden": 4
+  },
+  "found_by_visibility": {
+    "visible": 10,
+    "partial": 1,
+    "hidden": 0
+  },
+  "precision": 0.7857142857142857,
+  "f1": 0.48888888888888893,
+  "missed": [
+    "black_olives",
+    "butter",
+    "capers",
+    "chicken",
+    "chocolate_chips",
+    "cottage_cheese",
+    "cucumber",
+    "dill",
+    "egg",
+    "hard_cheese",
+    "heavy_cream",
+    "ketchup",
+    "lemon",
+    "milk",
+    "milk",
+    "milk",
+    "mustard",
+    "olive_oil",
+    "peanut_butter",
+    "yeast"
+  ],
+  "hallucinations": [
+    "balsamic_vinegar",
+    "margarine",
+    "tomato_paste"
+  ],
+  "duplicates": [],
+  "quantity_error": 0.2533333333333333,
+  "unit_mismatches": [],
+  "unknown_expected": 26,
+  "unknown_predicted": 5
+}

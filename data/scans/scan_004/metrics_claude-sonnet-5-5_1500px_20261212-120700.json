@@ -1,0 +1,47 @@
+{
+  "model": "claude-sonnet-5-5",
+  "max_side": 1500,
+  "seconds": 12.6,
+  "scan_id": "scan_004",
+  "expected": 25,
+  "predicted": 14,
+  "found": 14,
+  "recall": 0.56,
+  "recall_seen": 0.6363636363636364,
+  "recall_by_visibility": {
+    "visible": 0.7222222222222222,
+    "partial": 0.25,
+    "hidden": 0.0
+  },
+  "expected_by_visibility": {
+    "visible": 18,
+    "partial": 4,
+    "hidden": 3
+  },
+  "found_by_visibility": {
+    "visible": 13,
+    "partial": 1,
+    "hidden": 0
+  },
+  "precision": 1.0,
+  "f1": 0.717948717948718,
+  "missed": [
+    "blue_cheese",
+    "chili_pepper",
+    "cottage_cheese",
+    "feta",
+    "hard_cheese",
+    "hot_sauce",
+    "hot_sauce",
+    "margarine",
+    "mustard",
+    "mustard",
+    "plain_yogurt"
+  ],
+  "hallucinations": [],
+  "duplicates": [],
+  "quantity_error": 0.40905263157894733,
+  "unit_mismatches": [],
+  "unknown_expected": 13,
+  "unknown_predicted": 18
+}

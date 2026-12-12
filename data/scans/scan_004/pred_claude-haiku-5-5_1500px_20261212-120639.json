@@ -1,0 +1,221 @@
+{
+  "items": [
+    {
+      "ingredient_id": "butter",
+      "label": "masło w folii (drzwi)",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "sriracha Sriracha",
+      "quantity": 200.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "papryczki jalapeño w słoiku Casa Sur",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "label": "koncentrat pomidorowy w słoiczku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasta różowa w słoiku Smak",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasta w słoiku Rolnik (czerwona nakrętka)",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasta w małym słoiczku (niebieska nakrętka)",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos/musztarda w słoiku 190 g (żółta nakrętka)",
+      "quantity": 190.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pojemnik z resztkami jedzenia (drzwi)",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "ostry sos w butelce z czerwoną nakrętką",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez Kielecki w słoiku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup w plastikowej butelce",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos w butelce z fioletową etykietą",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pesto zielone w słoiku",
+      "quantity": 190.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "suszone pomidory Bonduelle 320 g",
+      "quantity": 320.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "chrzan w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "oliwki/ogórki w słoiku",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem w słoiku (zielona nakrętka)",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło Dobre (3 paczki po 200 g)",
+      "quantity": 600.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "bread",
+      "label": "pieczywo w woreczku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "sour_cream",
+      "label": "śmietana 18% Łaciata 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski Delikate 200 g",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Mlekovita Polskie 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "cabbage",
+      "label": "kapusta biała (główka)",
+      "quantity": 800.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "tomato",
+      "label": "pomidory",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "label": "sałata lodowa",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "kiszone warzywa z Chałupnicy",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "kiełbasa w woreczku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "mięso surowe na talerzu",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasztet w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ser Camembert w opakowaniu",
+      "quantity": 125.0,
+      "unit": "g",
+      "confidence": "medium"
+    }
+  ]
+}

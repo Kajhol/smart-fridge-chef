@@ -1,0 +1,165 @@
+{
+  "items": [
+    {
+      "ingredient_id": "egg",
+      "label": "jajka w wytłaczance",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "heavy_cream",
+      "label": "bita śmietanka Mleczna Dolina w sprayu",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "worcestershire_sauce",
+      "label": "sos Lea & Perrins Worcestershire",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "soy_sauce",
+      "label": "sos sojowy",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda w wyciskanym opakowaniu",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko UHT 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "yeast",
+      "label": "drożdże świeże w niebieskiej kostce",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "serek homogenizowany Danio",
+      "quantity": 130.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ser Camembert Président",
+      "quantity": 120.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "label": "jogurt Milsani",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój Owsiane Smoothie 250 ml",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "orange_juice",
+      "label": "sok w szklanej butelce",
+      "quantity": 750.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "tiramisu w naczyniu szklanym",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup w wyciskanej butelce",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "parówki w paczkach",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "hard_cheese",
+      "label": "ser żółty w plastrach",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pierogi w opakowaniu",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "chicken_broth",
+      "label": "bulion w dużym słoiku",
+      "quantity": 900.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem Samo Najlepsze w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "parówki w misce",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez w słoiku",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "konfitura z truskawek Łowicz",
+      "quantity": 240.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewka",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    }
+  ]
+}

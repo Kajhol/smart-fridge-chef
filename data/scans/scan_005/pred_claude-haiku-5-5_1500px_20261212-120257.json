@@ -1,0 +1,123 @@
+{
+  "items": [
+    {
+      "ingredient_id": "olive_oil",
+      "label": "oliwa z oliwek 250 ml",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Łewiatan 1,5% bez laktozy UHT 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup Heinz",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez Kielecki w słoiku",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda w słoiku (ciemna nakrętka)",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos w plastikowej butelce (etykieta SOS)",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda Heinz w szklanym słoiku",
+      "quantity": 185.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem / przecier w słoiku (zielona nakrętka)",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem / przecier w słoiku (czerwona nakrętka)",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna na talerzyku",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "label": "jogurt w kubku z pomarańczową etykietą",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pierogi z serem i jagodami (opakowanie)",
+      "quantity": 450.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "naleśniki (pancakes) w pojemniku",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki kiszone w woreczku 500 g",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki kiszone w woreczku (mniejszy)",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło / masło roślinne w tubce",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "garlic",
+      "label": "czosnek w opakowaniu",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "medium"
+    }
+  ]
+}

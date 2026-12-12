@@ -1,0 +1,116 @@
+{
+  "items": [
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez dekoracyjny Winiary 400 ml",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem Łowicz",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup Madero",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda Madero Miodowa",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło osełkowe",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "smalec wieprzowy Pikok",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Pilos 3,2%",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "buttermilk",
+      "label": "maślanka",
+      "quantity": 400.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek śmietankowy z pieprzem Piatnica",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek Almette",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło klarowane Pilos",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko w szklanej butelce",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "parówki z filetem z kurczaka Pikok",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewka",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    }
+  ]
+}

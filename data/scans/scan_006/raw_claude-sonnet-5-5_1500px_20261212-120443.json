@@ -1,0 +1,144 @@
+{
+  "items": [
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez w słoiku (Majonez)",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda Madero Miodowa 270 g",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Pilos UHT 3,2% 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "olive_oil",
+      "label": "oliwa z oliwek w ciemnej butelce",
+      "quantity": 400.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "balsamic_vinegar",
+      "label": "ocet balsamiczny w ciemnej butelce",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło w kostkach (drzwi)",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "label": "koncentrat pomidorowy w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem / przetwory w słoiku Samo najlepsze",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sok w butelce z czerwoną nakrętką",
+      "quantity": 400.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna w pojemniku",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "buttermilk",
+      "label": "maślanka w kartonie 1,5%",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek śmietankowy Piątnica z pieprzem",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "margarine",
+      "label": "Pilos Masło klarowane 99,8% 500 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek Almette lekki z ziołami",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój roślinny Alpro w kartonie",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "parówki Pikok z fileterm z piersi kurczaka",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewki w woreczku",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "green_onion",
+      "label": "dymka / szczypior w szufladzie",
+      "quantity": 50.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "sweet_potato",
+      "label": "batat",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasternak lub korzeń selera",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "low"
+    }
+  ]
+}

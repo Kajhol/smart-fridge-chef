@@ -3,7 +3,7 @@
 from typing import Any
 
 from smart_fridge_chef.dictionary import Ingredient, load_ingredients
-from smart_fridge_chef.vision import gemini_provider, openai_provider
+from smart_fridge_chef.vision import anthropic_provider, gemini_provider, openai_provider
 from smart_fridge_chef.vision.images import DEFAULT_MAX_SIDE
 from smart_fridge_chef.vision.prompt import build_system_prompt
 from smart_fridge_chef.vision.schema import Photo, ScanResult
@@ -52,4 +52,6 @@ def scan_raw(
         return gemini_provider.call(photos, system_prompt, model, max_side, client)
     if model.startswith("gpt-"):
         return openai_provider.call(photos, system_prompt, model, max_side, client)
+    if model.startswith("claude-"):
+        return anthropic_provider.call(photos, system_prompt, model, max_side, client)
     raise ValueError(f"Unknown provider for model: {model}")

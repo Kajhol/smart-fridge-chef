@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import sys
 import time
 from datetime import datetime
 from pathlib import Path
@@ -71,6 +72,8 @@ def main() -> None:
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--max-side", type=int, default=DEFAULT_MAX_SIDE)
     args = parser.parse_args()
+    # Na Windows wyjście przekierowane do pliku albo potoku ma kodowanie cp1250, które nie zna np. „ñ” z „jalapeño”.
+    sys.stdout.reconfigure(encoding="utf-8")
 
     load_dotenv()
     truth_path = args.folder / GROUND_TRUTH_FILE
@@ -83,21 +86,22 @@ def main() -> None:
     seconds = time.perf_counter() - start
     result = normalize_ids(raw, ingredients)
 
+    # Najpierw zapis, potem wypisywanie: błąd przy wypisywaniu nie może zgubić opłaconej odpowiedzi modelu.
+    run_name = f"{args.model}_{args.max_side}px_{datetime.now():%Y%m%d-%H%M%S}"
+    (args.folder / f"raw_{run_name}.json").write_text(raw.model_dump_json(indent=2), encoding="utf-8")
+    (args.folder / f"pred_{run_name}.json").write_text(result.model_dump_json(indent=2), encoding="utf-8")
+    metrics = evaluate(truth, result) if truth else None
+    if metrics:
+        report = {"model": args.model, "max_side": args.max_side, "seconds": round(seconds, 1), **metrics.model_dump()}
+        (args.folder / f"metrics_{run_name}.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+
     print(f"{args.model} | {args.max_side} px | {len(photos)} zdjęć | {seconds:.1f} s | {len(result.items)} pozycji\n")
     for item in result.items:
         print(f"  {str(item.ingredient_id):<20} {item.quantity:>7g} {item.unit:<4} {item.confidence:<7} {item.label}")
 
     print_id_changes(raw, result)
 
-    run_name = f"{args.model}_{args.max_side}px_{datetime.now():%Y%m%d-%H%M%S}"
-    (args.folder / f"raw_{run_name}.json").write_text(raw.model_dump_json(indent=2), encoding="utf-8")
-    (args.folder / f"pred_{run_name}.json").write_text(result.model_dump_json(indent=2), encoding="utf-8")
-
-    if truth is None:
+    if metrics is None:
         print(f"\nBrak {GROUND_TRUTH_FILE}, więc bez metryk.")
         return
-
-    metrics = evaluate(truth, result)
-    report = {"model": args.model, "max_side": args.max_side, "seconds": round(seconds, 1), **metrics.model_dump()}
-    (args.folder / f"metrics_{run_name}.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     print_metrics(metrics)

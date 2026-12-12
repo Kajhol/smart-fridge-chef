@@ -1,0 +1,165 @@
+{
+  "items": [
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda Madero",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "powidła węgierkowe Łowicz",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda miodowa Madero 270 g",
+      "quantity": 270.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "yeast",
+      "label": "drożdże Babuni",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "smalec Pikok",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Pilos 3,2% 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "olive_oil",
+      "label": "oliwa z oliwek w butelce",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "egg",
+      "label": "jajka w wytłaczance",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Polskie 1,5% 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek śmietankowy z pieprzem Piątnica",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "heavy_cream",
+      "label": "śmietanka Łowicz",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój migdałowy Alpro",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek śmietankowy Almette z ziołami",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło klarowane Pilos 500 g",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko w szklanej butelce",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "parówki z filetem z kurczaka Pikok",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "green_onion",
+      "label": "szczypiorek / dymka",
+      "quantity": 50.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewka",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "korzeń pietruszki",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "sweet_potato",
+      "label": "batat",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    }
+  ]
+}

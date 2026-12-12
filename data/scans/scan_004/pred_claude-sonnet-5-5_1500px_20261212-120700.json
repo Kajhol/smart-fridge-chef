@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda w słoiku 190 g (żółta)",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło w złotej folii (drzwi, część zużyta)",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "sos Sriracha",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "papryczki jalapeño w słoiku Casa de Sua",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "label": "koncentrat pomidorowy w słoiczku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos różowy w słoiku (Smak)",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "chrzan Rolnik w słoiku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z niebieską nakrętką (dip/pasta)",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez Kielecki, słoik częściowo zużyty",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "butelka z pomarańczowym sosem (czerwona nakrętka)",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup w butelce, prawie pusty",
+      "quantity": 80.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło extra 200 g (3 kostki)",
+      "quantity": 600.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "suszone pomidory w słoiku 320 g",
+      "quantity": 320.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pesto w słoiku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "oliwki zielone w słoiku",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z czerwoną pastą (ajvar/papryka)",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z ciemną zawartością (zielona nakrętka)",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "słoik z kremową masą (górna półka)",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "bread",
+      "label": "pieczywo w foliowej torbie",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "sour_cream",
+      "label": "śmietana 18% 400 g",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski Delikate",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "label": "mozzarella w opakowaniu",
+      "quantity": 125.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "buttermilk",
+      "label": "maślanka naturalna w butelce",
+      "quantity": 400.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "jogurt/deser w kubeczku (Zott)",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pojemnik z ciastem/wypiekami",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "szynka/kark w misce z wędlinami",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasztet w słoiku",
+      "quantity": 180.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasztet w puszce Camembert aromatyczny",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewki w woreczku",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "bell_pepper",
+      "label": "papryka czerwona",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "label": "sałata lodowa",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "kalarepa",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "kiszonki z Charsznicy",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "medium"
+    }
+  ]
+}

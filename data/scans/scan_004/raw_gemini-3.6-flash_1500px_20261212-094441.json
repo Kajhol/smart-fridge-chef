@@ -1,0 +1,144 @@
+{
+  "items": [
+    {
+      "ingredient_id": "butter",
+      "label": "masło ekstra 3 x 200 g",
+      "quantity": 600.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "sour_cream",
+      "label": "śmietana 18% Stąd Takie Dobre! 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski Delikate",
+      "quantity": 600.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mozzarella",
+      "label": "mozzarella w kulce 125 g",
+      "quantity": 125.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "buttermilk",
+      "label": "maślanka naturalna Mlekpol 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "Majonez Kielecki",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup w plastikowej butelce",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "sos Sriracha",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "ostry sos chili w szklanej butelce",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda w słoiczku 190 g",
+      "quantity": 190.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "label": "koncentrat pomidorowy w słoiczku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "chili_pepper",
+      "label": "papryczki jalapeño Casa de Sur w słoiku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "bell_pepper",
+      "label": "czerwona papryka",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "label": "sałata lodowa",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "ham",
+      "label": "wędzona szynka / boczek",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "blue_cheese",
+      "label": "ser camembert w pudełku",
+      "quantity": 120.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pesto zielone w słoiczku 190 g",
+      "quantity": 190.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "suszone pomidory w słoiku 320 g",
+      "quantity": 320.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasztet warzywny Lovege 180 g",
+      "quantity": 180.0,
+      "unit": "g",
+      "confidence": "high"
+    }
+  ]
+}

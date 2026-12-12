@@ -1,0 +1,137 @@
+{
+  "items": [
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez w słoiku/butelce",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda żółta w słoiku",
+      "quantity": 180.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda miodowa Madero 270 g",
+      "quantity": 270.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Pilos dla Mikołaja 3,2% 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "olive_oil",
+      "label": "oliwa z oliwek w ciemnozielonej butelce",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "soy_sauce",
+      "label": "sos sojowy w ciemnej butelce",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój w kartonie pomarańczowym (roślinny lub mleko)",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło w papierowych kostkach",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek śmietankowy Piątnica z pieprzem 150 g",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Produkt Polski 1,5% 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek Almette lekki z ziołami 150 g",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło klarowane Pilos 500 g",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój roślinny Alpro w kartonie",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna w pojemniku",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "parówki Pikok z filetem z piersi kurczaka 94%",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewka w foliowych torebkach",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "celery",
+      "label": "seler korzeniowy w torebce",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "napój mleczny w butelce bez etykiety",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "zupa lub bulion w pojemniku plastikowym",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "low"
+    }
+  ]
+}

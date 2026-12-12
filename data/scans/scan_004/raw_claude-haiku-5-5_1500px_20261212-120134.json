@@ -1,0 +1,200 @@
+{
+  "items": [
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "sos Sriracha",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "jalapeño w słoiku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "label": "koncentrat pomidorowy w słoiku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez Kielecki w słoiku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "ketchup",
+      "label": "ketchup w butelce",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "hot_sauce",
+      "label": "ostry sos w butelce",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasta/sos w słoiczku z różowym wiekiem",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasta w słoiczku z czerwonym wieczkiem",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasta w małym słoiczku",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "butter",
+      "label": "masło w kostkach",
+      "quantity": 600.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "bread",
+      "label": "chleb w woreczku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "sour_cream",
+      "label": "śmietana 18% Dobra 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "plain_yogurt",
+      "label": "jogurt naturalny Polski 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "cottage_cheese",
+      "label": "serek wiejski Delikatne",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sałatka/pasta w kubeczku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pesto zielone w słoiku",
+      "quantity": 180.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "suszone pomidory w słoiku 320 g",
+      "quantity": 320.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki/warzywa kiszone w słoiku",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "oliwki w słoiku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem/przetwór w słoiku",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pasztet w słoiku",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "kiełbasa w folii",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "mięso w misce",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "cabbage",
+      "label": "kapusta biała",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "lettuce",
+      "label": "sałata lodowa",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "tomato",
+      "label": "pomidor",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "bell_pepper",
+      "label": "papryka czerwona",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "kalarepa",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    }
+  ]
+}

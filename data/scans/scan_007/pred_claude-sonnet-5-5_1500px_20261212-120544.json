@@ -1,0 +1,151 @@
+{
+  "items": [
+    {
+      "ingredient_id": "egg",
+      "label": "jajka w pojemniku na drzwiach",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "bita śmietanka w sprayu Mleczna Dolina",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "soy_sauce",
+      "label": "sos sojowy w butelce z czerwoną zakrętką",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "worcestershire_sauce",
+      "label": "sos Worcestershire (butelka z żółtą etykietą Lea & Perrins)",
+      "quantity": 150.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda w żółtej tubie",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "musztarda lub sos w słoiku z żółtą zawartością",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "Lacidofil probiotyk",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko 1 l w kartonie",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "napój owocowy w butelce Owsiane Smoothie",
+      "quantity": 300.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "deser Danio",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek President",
+      "quantity": 100.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "tiramisu w szklanym naczyniu",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "parówki w opakowaniach",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "ham",
+      "label": "wędliny w plastrach w opakowaniach próżniowych",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "hard_cheese",
+      "label": "ser żółty w plastrach",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "zupa lub bulion w dużym słoiku z czerwoną zakrętką",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "konfitura z papryki Łowicz",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem lub przetwór w słoiku z czerwoną zakrętką",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "buraczki lub czerwona kapusta w słoiku",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewka w szufladzie",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pierogi w kartonowym pudełku",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "medium"
+    }
+  ]
+}

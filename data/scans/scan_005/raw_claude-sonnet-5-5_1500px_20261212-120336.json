@@ -1,0 +1,123 @@
+{
+  "items": [
+    {
+      "ingredient_id": "olive_oil",
+      "label": "oliwa z oliwek w ciemnej butelce 250 ml",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Lewiatan 1,5% bez laktozy UHT 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda w słoiku z zielonym wieczkiem",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "sos Heinz czosnkowy",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez Kielecki w słoiku",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos Winiary w pojemniku typu squeeze (musztardowy/majo)",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos Heinz Algierski",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pierogi z serem i jagodami",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pierogi w tacce",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem lub przecier w słoiku z czerwonym wieczkiem",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem lub przecier w słoiku z zielonym wieczkiem",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "jogurt owocowy w kubku",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna (połówka) na spodeczku",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki kiszone 500 g (opakowanie)",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "naleśniki / pancakes Virtu w pojemniku",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "margarine",
+      "label": "margaryna w kubeczku (Kasia/MD)",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ciemne przetwory w słoiku (np. wiśnie lub buraki)",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "low"
+    }
+  ]
+}

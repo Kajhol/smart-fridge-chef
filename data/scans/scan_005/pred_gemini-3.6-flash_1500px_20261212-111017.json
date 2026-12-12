@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "ingredient_id": "vegetable_oil",
+      "label": "olej z czarnuszki 250 ml",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko Lewiatan 1,5% bez laktozy 1 l",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda Rolnik",
+      "quantity": 175.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos czosnkowy Heinz",
+      "quantity": 220.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "sos Heinz Mayo",
+      "quantity": 220.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "mayonnaise",
+      "label": "majonez Kielecki",
+      "quantity": 310.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pierogi z serem i jagodami 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "lemon",
+      "label": "cytryna (połówka)",
+      "quantity": 0.5,
+      "unit": "pcs",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "jogurt owocowy 400 g",
+      "quantity": 400.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pancakes Virtu",
+      "quantity": 250.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "margarine",
+      "label": "margaryna MR",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "ogórki kiszone w woreczku",
+      "quantity": 1300.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "dżem w słoiku",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    }
+  ]
+}

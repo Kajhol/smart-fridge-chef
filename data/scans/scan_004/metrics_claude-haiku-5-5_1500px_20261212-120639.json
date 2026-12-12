@@ -1,0 +1,54 @@
+{
+  "model": "claude-haiku-5-5",
+  "max_side": 1500,
+  "seconds": 15.4,
+  "scan_id": "scan_004",
+  "expected": 25,
+  "predicted": 14,
+  "found": 11,
+  "recall": 0.44,
+  "recall_seen": 0.5,
+  "recall_by_visibility": {
+    "visible": 0.6111111111111112,
+    "partial": 0.0,
+    "hidden": 0.0
+  },
+  "expected_by_visibility": {
+    "visible": 18,
+    "partial": 4,
+    "hidden": 3
+  },
+  "found_by_visibility": {
+    "visible": 11,
+    "partial": 0,
+    "hidden": 0
+  },
+  "precision": 0.7857142857142857,
+  "f1": 0.5641025641025641,
+  "missed": [
+    "bell_pepper",
+    "blue_cheese",
+    "carrot",
+    "chili_pepper",
+    "cottage_cheese",
+    "feta",
+    "hard_cheese",
+    "hot_sauce",
+    "margarine",
+    "mozzarella",
+    "mustard",
+    "mustard",
+    "mustard",
+    "plain_yogurt"
+  ],
+  "hallucinations": [
+    "cabbage",
+    "milk",
+    "tomato"
+  ],
+  "duplicates": [],
+  "quantity_error": 1.0147690655209451,
+  "unit_mismatches": [],
+  "unknown_expected": 13,
+  "unknown_predicted": 17
+}

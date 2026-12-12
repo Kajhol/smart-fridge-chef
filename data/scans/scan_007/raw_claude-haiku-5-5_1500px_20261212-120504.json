@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "ingredient_id": "heavy_cream",
+      "label": "bita śmietanka Mleczna Dolina w sprayu",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": "mustard",
+      "label": "musztarda Heinz w butelce",
+      "quantity": 200.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "carrot",
+      "label": "marchewka w woreczku i w szufladzie",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": "cream_cheese",
+      "label": "serek homogenizowany Danio",
+      "quantity": 150.0,
+      "unit": "g",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "milk",
+      "label": "mleko 1 l w kartonie (fioletowy)",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "egg",
+      "label": "jajka w opakowaniach plastikowych",
+      "quantity": 18.0,
+      "unit": "pcs",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": "orange_juice",
+      "label": "sok pomarańczowy w butelce",
+      "quantity": 500.0,
+      "unit": "ml",
+      "confidence": "low"
+    },
+    {
+      "ingredient_id": null,
+      "label": "smoothie owocowe w butelce Tymbark",
+      "quantity": 250.0,
+      "unit": "ml",
+      "confidence": "medium"
+    },
+    {
+      "ingredient_id": null,
+      "label": "tiramisu w szklanym naczyniu",
+      "quantity": 500.0,
+      "unit": "g",
+      "confidence": "high"
+    },
+    {
+      "ingredient_id": null,
+      "label": "pierogi w opakowaniu",
+      "quantity": 300.0,
+      "unit": "g",
+      "confidence": "low"
+    }
+  ]
+}

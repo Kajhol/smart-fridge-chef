@@ -1,0 +1,33 @@
+{
+  "scan_id": "scan_005",
+  "date": "2026-12-12",
+  "photos": {
+    "drzwi.png": "door",
+    "polki_gorne.png": "shelves_upper",
+    "polki_dolne.png": "shelves_lower"
+  },
+  "notes": "Lodówka koleżanki (druga z trzech). Listę spisała właścicielka przy lodówce razem z widocznością (W/C/S), bez ilości: ilości szacunkowe ze zdjęć (błędu ilości nie interpretujemy). Zdjęcia w niskiej rozdzielczości (585×439, przesłane komunikatorem), więc etykiety są słabo czytelne. Wody niegazowanej z listy nie spisujemy (D-003). Masło klarowane (żółty kubek na górnej półce) wpisane jako butter (zastąpi masło w przepisie). Butelka w drzwiach to według listy właścicielki oliwa, ale etykieta (odczytana przez gemini-3.6-flash, potwierdzona przez nas) mówi „olej z czarnuszki”, więc null: to nie olej do smażenia. Sosy gotowe (czosnkowy, miodowo-musztardowy, 1000 wysp, musztardowy, algierski) jako null.",
+  "items": [
+    {"ingredient_id": null, "label": "olej z czarnuszki 250 ml", "quantity": 200, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": "milk", "label": "mleko bez laktozy 1,5% UHT 1 l, całe", "quantity": 1000, "unit": "ml", "visibility": "visible"},
+    {"ingredient_id": "mustard", "label": "musztarda w słoiczku (zielona nakrętka)", "quantity": 180, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": null, "label": "sos czosnkowy Heinz, rozpoczęty", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "sos miodowo-musztardowy", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "sos 1000 wysp", "quantity": 1, "unit": "pcs", "visibility": "hidden"},
+    {"ingredient_id": null, "label": "sos musztardowy", "quantity": 1, "unit": "pcs", "visibility": "hidden"},
+    {"ingredient_id": "mayonnaise", "label": "majonez Kielecki w słoiku, prawie pusty", "quantity": 30, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": null, "label": "syrop cola do saturatora", "quantity": 1, "unit": "pcs", "visibility": "partial"},
+    {"ingredient_id": null, "label": "wiśnie w soku, słoik", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "pancakes kupne w pudełku", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": "butter", "label": "masło klarowane", "quantity": 250, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": null, "label": "ogórki kiszone, 2 woreczki (jeden cały, jeden pół)", "quantity": 750, "unit": "g", "visibility": "visible"},
+    {"ingredient_id": null, "label": "pierogi gotowe (z serem i jagodami), 2 paczki", "quantity": 2, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": "lemon", "label": "pół cytryny na talerzyku", "quantity": 0.5, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": "hard_cheese", "label": "ser żółty do tostów, pół paczki", "quantity": 75, "unit": "g", "visibility": "partial"},
+    {"ingredient_id": null, "label": "jogurt owocowy, cały", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "buraczki domowe, 2 słoiczki (oba rozpoczęte)", "quantity": 2, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "konfitura, słoiczek", "quantity": 1, "unit": "pcs", "visibility": "hidden"},
+    {"ingredient_id": null, "label": "sos algierski Heinz", "quantity": 1, "unit": "pcs", "visibility": "visible"},
+    {"ingredient_id": null, "label": "sos w butelce, praktycznie pusty", "quantity": 1, "unit": "pcs", "visibility": "partial"}
+  ]
+}
